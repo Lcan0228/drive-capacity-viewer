@@ -1,0 +1,12 @@
+{
+  "name": "drive-capacity-viewer",
+  "version": "1.0.0",
+  "description": "A small Electron app that shows capacity and free space for C, D, and E drives.",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "devDependencies": {
+    "electron": "^31.7.7"
+  }
+}
